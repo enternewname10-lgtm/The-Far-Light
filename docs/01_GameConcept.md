@@ -3,7 +3,7 @@
 **Genre:** Third-person psychological survival horror | **Team:** Small/beginner | **Session:** Story-driven, ~8-10 hrs
 
 ## Premise
-Winter 1907. Four people are snowed in at a remote Northern Ontario trading post with too little food and no way out. Each night a faint red light appears somewhere in the dark timber, and nobody agrees on what it is. As hunger and distrust grow, the camp starts to fear each other more than the cold. Months later, the NWMP arrive to judge what happened.
+Winter 1907. Four gold prospectors are snowed in at a remote Northern Ontario trading post (an abandoned post they found and use as their base camp and gold store) with too little food and no way out. Each night a faint red light appears somewhere in the dark timber, and nobody agrees on what it is. As hunger and distrust grow, the camp starts to fear each other more than the cold. Months later, the NWMP arrive to judge what happened.
 
 ## Themes & Emotional Direction
 - Themes: isolation, starvation, paranoia, survival ethics, survival logic vs. outside law.
